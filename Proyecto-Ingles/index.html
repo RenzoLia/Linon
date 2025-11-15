@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINON | Refined Luxury Fashion</title>
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div id="splash-superior" class="splash-mitad"></div>
+    <div id="splash-inferior" class="splash-mitad"></div>
+    <div id="splash-logo">LINON</div>
+    <main id="contenido-principal" class="oculto">
+
+        <header id="encabezado-principal">
+            <nav>
+                <div class="logo">LINON</div>
+
+                <div class="menu-hamburguesa" id="menu-hamburguesa">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <ul class="enlaces-nav" id="enlaces-nav">
+                    <li><a href="#inicio">HOME</a></li>
+                    <li><a href="#catalogo">THE COLLECTION</a></li>
+                    <li><a href="#estilos">LOOKBOOK</a></li>
+                    <li><a href="#narrativa">THE DESIGNER</a></li>
+                    <li><a href="#contacto">CONTACT</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section id="inicio" class="seccion-contenido">
+            <div class="banner-hero">
+                <h1 class="titulo-serif">TIMELESS ELEGANCE THE ART OF DRESSING.</h1>
+                <p class="texto-sans">Capsule collections. Premium fibers. Modern tailoring.</p>
+                <a href="#catalogo" class="boton-cta boton-ancla">DISCOVER THE COLLECTION</a>
+            </div>
+            <div class="modulo-destacado">
+                <h2 class="titulo-seccion">LAUNCH OF THE WEEK</h2>
+                <div id="cuenta-regresiva" class="contador-tiempo">10D 00H 00M 00S</div>
+
+                <div class="tarjeta-producto"
+                    data-id="destacado"
+                    data-nombre="PURE LINEN SHIRT"
+                    data-precio="$120.00 USD"
+                    data-img-frontal="imagenes/camisa1.png"
+                    data-img-trasera="imagenes/camisa1.png"
+                    data-img-detalle="imagenes/camisa1.png">
+                    <img src="imagenes/camisa1.png" alt="Featured Shirt">
+                    <p class="texto-sans">PURE LINEN SHIRT</p>
+                    <button class="boton-cta abrir-modal-detalle">SEE DETAILS</button>
+                </div>
+            </div>
+        </section>
+        <section id="catalogo" class="seccion-contenido seccion-catalogo">
+            <h1 class="titulo-serif">THE COLLECTION</h1>
+            <p class="texto-sans">Explore our selection of essential pieces.</p>
+            <div class="barra-filtro">
+                <label for="filtro-talla">Size:</label>
+                <select id="filtro-talla">
+                    <option value="todos">All</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="XL">XL</option>
+                </select>
+                <label for="filtro-precio">Price:</label>
+                <select id="filtro-precio">
+                    <option value="todos">All</option>
+                    <option value="bajo">Low (Less than $150)</option>
+                    <option value="alto">High (Over $150)</option>
+                </select>
+            </div>
+            <div class="rejilla-productos">
+                <div class="item-producto" data-id="p-001" data-talla="M" data-precio="bajo" data-nombre="MILAN SHIRT (Linen)"
+                    data-img-frontal="imagenes/camisa2.png"
+                    data-img-trasera="imagenes/camisa2.png"
+                    data-img-detalle="imagenes/camisa2.png">
+                    <img src="imagenes/camisa2.png" alt="Milan Linen Shirt">
+                    <h3 class="nombre-producto">MILAN SHIRT (Linen)</h3>
+                    <p data-precio-valor="120.00">$120.00 USD</p>
+                    <button class="boton-cta abrir-modal-detalle">SEE DETAILS</button>
+                </div>
+                <div class="item-producto" data-id="p-002" data-talla="L" data-precio="alto" data-nombre="SILK BLAZER"
+                    data-img-frontal="imagenes/camisa3.png"
+                    data-img-trasera="imagenes/camisa3.png"
+                    data-img-detalle="imagenes/camisa3.png">
+                    <img src="imagenes/camisa3.png" alt="Silk Blazer">
+                    <h3 class="nombre-producto">SILK BLAZER</h3>
+                    <p data-precio-valor="250.00">$250.00 USD</p>
+                    <button class="boton-cta abrir-modal-detalle">SEE DETAILS</button>
+                </div>
+                <div class="item-producto" data-id="p-003" data-talla="S" data-precio="bajo" data-nombre="PIMA COTTON SHIRT"
+                    data-img-frontal="imagenes/camisa4.png"
+                    data-img-trasera="imagenes/camisa4.png"
+                    data-img-detalle="imagenes/camisa4.png">
+                    <img src="imagenes/camisa4.png" alt="Pima Cotton Shirt">
+                    <h3 class="nombre-producto">PIMA COTTON SHIRT</h3>
+                    <p data-precio-valor="95.00">$95.00 USD</p>
+                    <button class="boton-cta abrir-modal-detalle">SEE DETAILS</button>
+                </div>
+                <div class="item-producto" data-id="p-004" data-talla="XL" data-precio="alto" data-nombre="CASHMERE COAT"
+                    data-img-frontal="imagenes/camisa5.png"
+                    data-img-trasera="imagenes/camisa5.png"
+                    data-img-detalle="imagenes/camisa5.png">
+                    <img src="imagenes/camisa5.png" alt="Cashmere Coat">
+                    <h3 class="nombre-producto">CASHMERE COAT</h3>
+                    <p data-precio-valor="380.00">$380.00 USD</p>
+                    <button class="boton-cta abrir-modal-detalle">SEE DETAILS</button>
+                </div>
+                <div class="item-producto" data-id="p-005" data-talla="M" data-precio="bajo" data-nombre="LINEN TROUSERS"
+                    data-img-frontal="imagenes/camisa6.png"
+                    data-img-trasera="imagenes/camisa6.png"
+                    data-img-detalle="imagenes/camisa6.png">
+                    <img src="imagenes/camisa6.png" alt="Linen Trousers">
+                    <h3 class="nombre-producto">LINEN TROUSERS</h3>
+                    <p data-precio-valor="110.00">$110.00 USD</p>
+                    <button class="boton-cta abrir-modal-detalle">SEE DETAILS</button>
+                </div>
+                <div class="item-producto" data-id="p-006" data-talla="L" data-precio="bajo" data-nombre="STRUCTURED SHIRT"
+                    data-img-frontal="imagenes/camisa7.png"
+                    data-img-trasera="imagenes/camisa7.png"
+                    data-img-detalle="imagenes/camisa7.png">
+                    <img src="imagenes/camisa7.png" alt="Structured Shirt">
+                    <h3 class="nombre-producto">STRUCTURED SHIRT</h3>
+                    <p data-precio-valor="130.00">$130.00 USD</p>
+                    <button class="boton-cta abrir-modal-detalle">SEE DETAILS</button>
+                </div>
+            </div>
+        </section>
+        <section id="estilos" class="seccion-estilos">
+            <h1 class="titulo-serif">LOOKBOOK</h1>
+            <p class="texto-sans">Inspiration for refined and conscious style.</p>
+            <div class="carrusel-contenedor">
+                <div class="item-carrusel">
+                    <img src="imagenes/camisa8.png" alt="Coastal Style">
+                    <p>COASTAL STYLE</p>
+                </div>
+                <div class="item-carrusel">
+                    <img src="imagenes/camisa9.png" alt="Summer Afternoon">
+                    <p>SUMMER AFTERNOON</p>
+                </div>
+                <div class="item-carrusel">
+                    <img src="imagenes/camisa10.png" alt="Formal Evening">
+                    <p>FORMAL EVENING</p>
+                </div>
+                <div class="item-carrusel">
+                    <img src="imagenes/camisa3.png" alt="Casual Tailoring">
+                    <p>CASUAL TAILORING</p>
+                </div>
+                <div class="item-carrusel">
+                    <img src="imagenes/camisa5.png" alt="Monochromatic">
+                    <p>MONOCHROMATIC</p>
+                </div>
+                <div class="item-carrusel">
+                    <img src="imagenes/camisa2.png" alt="Essentials">
+                    <p>ESSENTIALS</p>
+                </div>
+            </div>
+        </section>
+        <section id="narrativa" class="seccion-contenido seccion-narrativa">
+            <div class="narrativa-contenido">
+                <h1 class="titulo-serif">THE DESIGNER</h1>
+                <p class="texto-sans">Behind every stroke there is a manifesto. Behind every thread there is a voice.</p>
+
+                <div class="artista-bio">
+                    <img src="imagenes/personaje.png" alt="Designer Photo" class="img-artista">
+                    <h2 class="nombre-artista">Lia</h2>
+                    <p class="texto-sans">Lia is the creative director of **Linon**. Her philosophy is based on *warm minimalism* and *sustainability*.
+                    Tired of fast fashion, Lia focuses on durability and impeccable patterning, creating pieces that transcend the season.
+                    Each collection is an ode to craftsmanship and conscious luxury.</p>
+                </div>
+            </div>
+        </section>
+        <section id="contacto" class="seccion-contacto">
+            <h1 class="titulo-serif" style="text-align: center;">CONTACT & CUSTOMER SERVICE</h1>
+
+            <div class="contacto-flex">
+                <div class="formulario-contacto">
+                    <h2>Send us a message</h2>
+                    <form action="#" method="POST">
+                        <label for="nombre">Name</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <label for="mensaje">Message</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        <button type="submit" class="boton-cta">SEND</button>
+                    </form>
+                </div>
+                <div class="info-contacto">
+                    <h2>Customer Service</h2>
+                    <p><strong>Email:</strong> <a href="mailto:info@linon.com">info@linon.com</a></p>
+                    <p><strong>Address:</strong> Main Av. 123, Bogotá, Colombia.</p>
+
+                    <div class="redes-sociales">
+                        <p><strong>Follow us:</strong></p>
+                        <ul class="lista-iconos">
+                            <li><a href="https://instagram.com/linon_atelier" target="_blank"><i class="fab fa-instagram"></i> Instagram (@linon_atelier)</a></li>
+                            <li><a href="https://facebook.com/linon_atelier" target="_blank"><i class="fab fa-facebook-f"></i> Facebook (@linon_atelier)</a></li>
+                        </ul>
+                    </div>
+                    <div class="whatsapp-link">
+                        <p>Need immediate assistance?</p>
+                        <a href="https://wa.me/573001234567" target="_blank" class="boton-cta boton-secundario">PRIVATE CHAT (WHATSAPP)</a>
+                        <p>Service hours: Monday to Friday, 9:00 - 18:00.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <div id="modal-detalle" class="modal">
+        <div class="contenido-modal modal-detalle">
+            <span class="boton-cerrar cerrar-detalle">&times;</span>
+
+            <div id="detalle-producto-contenedor">
+                <div class="detalle-galeria">
+                    <img id="detalle-imagen-principal" src="imagenes/camisa1.png" alt="Main view" class="imagen-detalle-principal">
+
+                    <div class="vistas-secundarias" id="detalle-vistas-secundarias">
+                        </div>
+                </div>
+                <div class="detalle-info">
+                    <h2 id="detalle-nombre" class="titulo-serif">SHIRT [NAME]</h2>
+                    <p class="precio-actual"><strong id="detalle-precio" class="precio-destacado">$XX.XX USD</strong></p>
+
+                    <p class="descripcion-corta">"An essential piece from our collection, crafted from the finest European linen fibers. Durability and elegance in a modern cut."</p>
+
+                    <div class="opciones-talla">
+                        <label for="selector-talla">Size:</label>
+                        <select id="selector-talla">
+                            <option value="S">S - (Stock: 5)</option>
+                            <option value="M">M - (Stock: 12)</option>
+                            <option value="L">L - (Stock: 8)</option>
+                            <option value="XL">XL - (Stock: 2)</option>
+                        </select>
+                    </div>
+                    <button class="boton-cta abrir-modal-compra" style="width: 100%; margin-top: 20px;">ADD TO CART</button>
+
+                    <p style="text-align: center; margin-top: 10px; font-size: 0.8rem; color: rgba(0, 0, 0, 0.5);">Click "Add to Cart" to go to the simulated purchase form.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="modal-compra" class="modal">
+        <div class="contenido-modal">
+            <span class="boton-cerrar">&times;</span>
+            <h2 class="titulo-serif">COMPLETE PURCHASE</h2>
+            <p>You're one step away from acquiring this exclusive piece.</p>
+            <form id="formulario-pago">
+                <label for="nombre-pago">Full Name</label>
+                <input type="text" id="nombre-pago" required>
+                <label for="telefono">Phone Number</label>
+                <input type="tel" id="telefono" required>
+                <label for="direccion">Complete Shipping Address</label>
+                <input type="text" id="direccion" required>
+                <label for="metodo">Payment Method</label>
+                <select id="metodo" required>
+                    <option value="" disabled selected>Select a method</option>
+                    <option value="tarjeta">Card (Amex/Visa/MC)</option>
+                    <option value="paypal">PayPal</option>
+                    <option value="transferencia">Bank Transfer</option>
+                </select>
+
+                <p style="margin-top: 15px; font-size: 0.9em;">(Simulated payment. You will be contacted to complete the transaction).</p>
+                <button type="submit" class="boton-cta" style="width: 100%;">PROCEED TO PAYMENT</button>
+            </form>
+        </div>
+    </div>
+    <div id="modal-exito" class="modal">
+        <div class="contenido-modal">
+            <span class="boton-cerrar-exito">&times;</span>
+            <div class="recibo-ticket">
+                <h1 class="titulo-serif">SUCCESS!</h1>
+                <h2 class="titulo-seccion" style="text-align: center;">PURCHASE COMPLETED</h2>
+                <hr>
+                <p><strong>Transaction ID:</strong> LNX-2025-001</p>
+                <p><strong>Product:</strong> Pure Linen Shirt</p>
+                <p><strong>Total:</strong> $120.00 USD</p>
+                <hr>
+                <p>Your order will be shipped to:</p>
+                <p><strong id="direccion-recibo" class="precio-destacado">Shipping Address</strong></p>
+                <p>We will contact you at: <strong id="telefono-recibo" class="precio-destacado">Phone Number</strong></p>
+            </div>
+            <p style="text-align: center; margin-top: 20px;">Thank you for choosing Linon.</p>
+        </div>
+    </div>
+    <script src="javascript/script.js"></script>
+</body>
+</html>
